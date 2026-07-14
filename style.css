@@ -1,0 +1,145 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.gradient-btn {
+    background: linear-gradient(45deg, #0e92df, #ee0371);
+    border: none;
+    color: white;
+}
+
+.hero {
+    background: url('home-bg.jpg') center/cover no-repeat;
+    height: 90vh;
+}
+
+.info {
+    background: linear-gradient(45deg, #0e92df, #ee0371);
+}
+
+/* footer */
+
+.Footer i {
+    padding: 20px;
+    font-size: 30px;
+}
+
+li {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    padding: 5px;
+    color: black;
+}
+
+
+
+.item {
+    position: relative;
+}
+
+.item a:hover {
+    background-color: blanchedalmond;
+}
+
+.item a {
+    padding: 10px;
+    border-radius: 50%;
+    border: 1px solid rgb(23, 195, 218);
+    font-size: 20px;
+    position: fixed;
+    bottom: 10px;
+    right: 40px;
+}
+
+.item a i{
+   color: aqua;
+}
+
+/* shared extra content and animation styles */
+.extra-section {
+    opacity: 0;
+    animation: fadeIn 0.9s ease-out forwards;
+}
+.extra-section .anim-card {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s ease-out forwards, floatUp 4s ease-in-out 1.5s infinite alternate;
+}
+.extra-section .row > .col-md-6:nth-child(1) .anim-card {
+    animation-delay: 0.2s;
+}
+.extra-section .row > .col-md-6:nth-child(2) .anim-card {
+    animation-delay: 0.4s;
+}
+.badge.extra-tag {
+    animation: softGlow 2.5s ease-in-out infinite alternate;
+}
+.gradient-btn {
+    animation: glowBtn 4s ease-in-out infinite;
+}
+.page-marquee {
+    background: rgba(14,146,223,0.14);
+    overflow: hidden;
+    padding: 12px 0;
+}
+.marquee-wrap {
+    overflow: hidden;
+}
+.marquee-text {
+    display: inline-block;
+    white-space: nowrap;
+    animation: marquee 14s linear infinite;
+    color: #0e92df;
+    font-weight: 600;
+}
+.footer-note {
+    font-size: 0.95rem;
+    background: rgba(0,0,0,0.08);
+    border-top: 1px solid rgba(255,255,255,0.12);
+}
+p {
+    opacity: 0;
+    animation: fadeInText 1.0s ease-out forwards;
+}
+p:nth-of-type(1) {
+    animation-delay: 0.15s;
+}
+p:nth-of-type(2) {
+    animation-delay: 0.25s;
+}
+p:nth-of-type(3) {
+    animation-delay: 0.35s;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(25px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeInText {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes floatUp {
+    from { transform: translateY(0); }
+    to { transform: translateY(-8px); }
+}
+@keyframes softGlow {
+    from { box-shadow: 0 0 8px rgba(14,146,223,0.25); }
+    to { box-shadow: 0 0 18px rgba(238,3,113,0.35); }
+}
+@keyframes glowBtn {
+    0%, 100% { box-shadow: 0 0 12px rgba(14,146,223,0.2); }
+    50% { box-shadow: 0 0 22px rgba(238,3,113,0.25); }
+}
+@keyframes marquee {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+}
+
+   
